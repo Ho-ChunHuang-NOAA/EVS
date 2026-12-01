@@ -385,7 +385,9 @@ class PerformanceDiagram:
         ax.add_artist(thresh_legend)
         model_legend_handles = []
         model_legend_labels = []
-        if self.plot_info_dict['EVAL_DATA_TYPE'] in [ "hourly_r2o", "daily_r2o", "hourly_aod_r2o" ]:
+        if self.plot_info_dict['EVAL_DATA_TYPE'] in [ "hourly_aod_r2o" ]:
+            model_plot_settings_dict = plot_specs_pd.get_model_plot_settings_aqm_eval_raw()
+        elif self.plot_info_dict['EVAL_DATA_TYPE'] in [ "hourly_r2o", "daily_r2o" ]:
             model_plot_settings_dict = plot_specs_pd.get_model_plot_settings_aqm_eval()
         elif self.plot_info_dict['EVAL_DATA_TYPE'] in [ "hourly_omdctm" ]:
             model_plot_settings_dict = plot_specs_pd.get_model_plot_settings_omdctm()

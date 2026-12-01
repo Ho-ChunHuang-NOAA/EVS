@@ -444,6 +444,7 @@ elif JOB_GROUP == 'make_plots':
         plot_info_dict['plot_diff_fig'] = plot_diff_fig
         plot_info_dict['obs_src_name'] = obs_src_name
         plot_info_dict['EVAL_DATA_TYPE'] = EVAL_DATA_TYPE
+        plot_info_dict['VERIF_CASE'] = VERIF_CASE
         for ts_info in \
                 list(itertools.product(valid_hrs, fhrs, var_info)):
             date_info_dict['valid_hr_start'] = str(ts_info[0])
@@ -502,6 +503,7 @@ elif JOB_GROUP == 'make_plots':
         plot_info_dict['plot_diff_fig'] = plot_diff_fig
         plot_info_dict['obs_src_name'] = obs_src_name
         plot_info_dict['EVAL_DATA_TYPE'] = EVAL_DATA_TYPE
+        plot_info_dict['VERIF_CASE'] = VERIF_CASE
         plot_info_dict['fbar_obar_ts_ymax_fix'] = fbar_obar_ts_ymax_fix
         plot_info_dict['fbar_obar_ts_ymin_fix'] = fbar_obar_ts_ymin_fix
         plot_info_dict['fbar_obar_ts_ytick_fix'] = fbar_obar_ts_ytick_fix
@@ -581,6 +583,7 @@ elif JOB_GROUP == 'make_plots':
         plot_info_dict['plot_diff_fig'] = plot_diff_fig
         plot_info_dict['obs_src_name'] = obs_src_name
         plot_info_dict['EVAL_DATA_TYPE'] = EVAL_DATA_TYPE
+        plot_info_dict['VERIF_CASE'] = VERIF_CASE
         for la_info in list(itertools.product(valid_hrs, var_info)):
             date_info_dict['valid_hr_start'] = str(la_info[0])
             date_info_dict['valid_hr_end'] = str(la_info[0])
@@ -638,6 +641,7 @@ elif JOB_GROUP == 'make_plots':
         plot_info_dict['plot_diff_fig'] = plot_diff_fig
         plot_info_dict['obs_src_name'] = obs_src_name
         plot_info_dict['EVAL_DATA_TYPE'] = EVAL_DATA_TYPE
+        plot_info_dict['VERIF_CASE'] = VERIF_CASE
         for la_info in list(var_info):
             date_info_dict['valid_hr_start'] = valid_hr_start
             date_info_dict['valid_hr_end'] = valid_hr_end
@@ -707,6 +711,7 @@ elif JOB_GROUP == 'make_plots':
         plot_info_dict['plot_diff_fig'] = plot_diff_fig
         plot_info_dict['obs_src_name'] = obs_src_name
         plot_info_dict['EVAL_DATA_TYPE'] = EVAL_DATA_TYPE
+        plot_info_dict['VERIF_CASE'] = VERIF_CASE
         for vha_info in list(var_info):
             date_info_dict['valid_hr_start'] = valid_hr_start
             date_info_dict['valid_hr_end'] = valid_hr_end
@@ -769,6 +774,7 @@ elif JOB_GROUP == 'make_plots':
         plot_info_dict['plot_diff_fig'] = plot_diff_fig
         plot_info_dict['obs_src_name'] = obs_src_name
         plot_info_dict['EVAL_DATA_TYPE'] = EVAL_DATA_TYPE
+        plot_info_dict['VERIF_CASE'] = VERIF_CASE
         for vhafm_info in list(var_info):
             date_info_dict['valid_hr_start'] = valid_hr_start
             date_info_dict['valid_hr_end'] = valid_hr_end
@@ -884,6 +890,7 @@ elif JOB_GROUP == 'make_plots':
         plot_info_dict['plot_diff_fig'] = plot_diff_fig
         plot_info_dict['obs_src_name'] = obs_src_name
         plot_info_dict['EVAL_DATA_TYPE'] = EVAL_DATA_TYPE
+        plot_info_dict['VERIF_CASE'] = VERIF_CASE
         for ta_info in list(itertools.product(valid_hrs, fhrs)):
             date_info_dict['valid_hr_start'] = str(ta_info[0])
             date_info_dict['valid_hr_end'] = str(ta_info[0])
@@ -953,6 +960,7 @@ elif JOB_GROUP == 'make_plots':
         plot_info_dict['plot_diff_fig'] = plot_diff_fig
         plot_info_dict['obs_src_name'] = obs_src_name
         plot_info_dict['EVAL_DATA_TYPE'] = EVAL_DATA_TYPE
+        plot_info_dict['VERIF_CASE'] = VERIF_CASE
         for tafvm_info in list(var_info):
             date_info_dict['valid_hr_start'] = valid_hr_start
             date_info_dict['valid_hr_end'] = valid_hr_end
@@ -1070,6 +1078,7 @@ elif JOB_GROUP == 'make_plots':
         plot_info_dict['plot_diff_fig'] = plot_diff_fig
         plot_info_dict['obs_src_name'] = obs_src_name
         plot_info_dict['EVAL_DATA_TYPE'] = EVAL_DATA_TYPE
+        plot_info_dict['VERIF_CASE'] = VERIF_CASE
         for pd_info in list(itertools.product(valid_hrs, fhrs)):
             date_info_dict['valid_hr_start'] = str(pd_info[0])
             date_info_dict['valid_hr_end'] = str(pd_info[0])
